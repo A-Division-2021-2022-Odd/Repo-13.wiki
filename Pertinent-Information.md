@@ -169,3 +169,60 @@ https://www.instructables.com/SEEDS-SOWING-ROBOT/
 Swetha S , Shreeharsha G.H’’solar Operated Automatic Seed Sowing machine’’..International
 Journal Of Advanced Agricultural Sciences And Technology 2015, Volume 4, Issue 1, pp. 67
 – 71, Article ID Sci – 223 ISSN: 2320 – 026X 
+
+
+
+#  Automated fruit harvesting robot
+
+Automation and labor saving in agriculture have been required recently. However, mechanization and robots for growing fruits have not been advanced. This study proposes a method of detecting fruits and automated harvesting using a robot arm. A highly fast and accurate method with a Single Shot MultiBox Detector is used herein to detect the position of fruit, and a stereo camera is used to detect the three-dimensional position.
+
+Fig.1 Automated fruit harvesting robot
+
+![fruit harvesting](https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs40648-019-0141-2/MediaObjects/40648_2019_141_Fig14_HTML.jpg?as=webp)
+
+Fig.2 Working Model of fruit harvesting robot
+
+![afhr](https://media3.giphy.com/media/v4sOCVX9Dhsv6/giphy.gif)
+
+Fig.3 Flow chart of automated fruit harvesting robot
+
+![afhr](https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs40648-019-0141-2/MediaObjects/40648_2019_141_Fig2_HTML.png?as=webp)
+
+
+#   Function
+
+The automatic harvesting of fruits by a robot involves 4 big fuctions: 
+* 1 fruit detection and localization on trees using computer vision with a sensor
+* 2 robot arm motion to the position of the detected fruit and fruit harvesting by the end effector without damaging target fruit and its tree
+* 3 The harvest time for each fruit is approximately 16 sec
+* 4 Detecting the fruit position and calculating the joint angle at that position will take approximately 2 sec
+
+#   Components
+
+* Controllers
+* Arms
+* End Effector
+* Drives
+* Sensors
+* Several screws and nuts 
+
+#   Mechanism
+
+* ###  Controllers: This is the brain of the robotic arm. It is the processor that holds the program that controls the entire robot. The program is created and fed into the controller by a technician, and depending on how advanced it may be, some processors like those on an EVS robot arm are autonomous. Once they are programmed, they handle the rest of the work on their own. Controllers can either be complex, like those found in heavy manufacturing, or they can be simple, like those found in joysticks.
+
+* ###  Arms: These are the main sections of the robotic arm, and they take up the biggest space. A robotic arm is made up of three parts: a wrist, an elbow, and a shoulder. All these are designed as joints to allow some flexibility for the arm to move with freedom in any direction. It can go forward, backward, up, and down and it can even rotate and spin. Each of the three parts works in tandem with each other to ensure the machine is able to handle the tasks it was designed for.
+
+* ###  End Effector: This is the part that resembles fingers, and in most cases, it comes in the form of two claws. It is the part of the robotic arm that takes care of the actual work by grabbing, pulling, lifting, and dropping. They open and close on command and can be very strong at times enough to lift very heavy loads bigger than the entire arm itself. End effectors have a high level of flexibility, and they can move in any direction and spin at the same time.
+
+* ###  Drives: These are the motors that provide movement for every part of the robot arm. They are located in between the joints,, and they move independently of each other at varying speeds to propel the arm in any direction as dictated by the controller. They rely on belts to move parts as fast or as slow as needed.
+
+* ###  Sensors: These are advanced parts of the robotic arm that are responsible for determining the space around the robot. Robotic sensors are able to detect if there’s an obstacle nearby and the information that they relay back to the controller is what allows the robotic arm to avoid collisions. This is how fast robotic arms are able to work alongside each other and people in close proximity without any accident occurring.
+
+
+#  Links
+
+* https://robomechjournal.springeropen.com/articles/10.1186/s40648-019-0141-2 
+  Author :- Onishi, Y., Yoshida, T., Kurita, H. et al. An automated fruit harvesting robot by using deep learning. Robomech J 6, 13 (2019).
+* https://www.evsint.com/robotic-arm-mechanism/
+* https://itstillworks.com/parts-robotic-arm-5913826.html
+
