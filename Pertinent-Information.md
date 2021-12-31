@@ -226,3 +226,5 @@ The automatic harvesting of fruits by a robot involves 4 big fuctions:
 * https://www.evsint.com/robotic-arm-mechanism/
 * https://itstillworks.com/parts-robotic-arm-5913826.html
 
+
+
