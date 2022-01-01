@@ -227,7 +227,59 @@ The automatic harvesting of fruits by a robot involves 4 big fuctions:
 * https://itstillworks.com/parts-robotic-arm-5913826.html
 
 
+# Crop weeding robot
 
+ Crop weeding is a one of the most important job for farmers. with the help of robot we can do fast and easy. India is a country of rural. It has approximate 640,867 villages. Most of the villages are associated with agriculture. 57 % (50 – 60%) people are depending upon agriculture for their livelihood. Weed control is vital to agriculture, Because weeds decrease yield, increase production costs, interfere with harvest, and lower production quality. Weeds also impede irrigation water-flow, interfere with pesticide application, and harbour diseases organism. Weeding  robots are one answer to the problem of sustainability. The accuracy that they can provide can reduce the amount of chemicals used significantly, helping Australia move to a more organic farming style. 
+
+![solar weeing robot](https://siamagazin.com/wp-content/uploads/2019/07/efwef-min-2.jpg)
+
+![working model of solar weeding robot](https://best-about.net/wp-content/uploads/2018/11/ecorobotix-diagram-1024x612.jpg)
+
+# Flow chart of solar weeding robot
+
+![flow char](https://ars.els-cdn.com/content/image/1-s2.0-S0168169907001688-gr4.jpg)
+
+## FUNTION OF SOLAR WEEDING ROBOT
+  To overcome the pollution created by exhaust gases after the usage of diesel, solar weeding robot is proposed to replace the existing weeding technique. The machine utilizes solar energy for its operations and reduces the need of diesel, which contributes decrease in pollution and scarcity of diesel in remote area.
+
+## COMPONENTS
+* CAMERA
+* Raspberry Pi 2 board
+* L298 Motor driver
+* IR SENSOR\ ULTRASONIC SENSOR
+* DC Motor
+* SOLAR PANEL 
+* ROTAVATOR 
+* POWER BUTTON
+* Ultrsonic sensor
+* SOLAR CELL
+
+## MECHANISM OF SOLAR WEEDING ROBOT
+
+ The solar weeding robot kit includes a solar power panel that collects solar heat energy into an electric energy drive motor, which drives the gears to make the machine run smoothly. Powered by the sun, no batteries. The S5s Security Robot is equipped with solar panels and is capable of performing continuous video monitoring without the use of external power grids.
+
+## CAMERA:
+ The camera should be effective in tracking predefined colors. It should also be easy for a user, to re-configure the camera for changing light Conditions or a new color to be tracked. The camera should have a descent window of view. while still having the ability to distinguish small color blobs. However, if the color to be tracked is green, boundary in the field of vision should be set to avoid recognizing corn instead of weeds.
+
+## ULTRA SOUND SENSOR
+  An ultrasound range finder is used to locate the distance from itself to the nearest obstacle. It woks by emitting a burst frequency of ultrasound and By measuring the time at which the echo pulse comes back (Fig 3.8):
+Distance = 344m.s-1 / Time_to_Echo
+
+## SOLAR PANEL 
+  Solar panels are those devices which are used to absorb the sun's rays and convert them into electricity or heat. Description: A solar panel is actually a collection of solar (or photovoltaic) cells, which can be used to generate electricity through photovoltaic effect.
+
+## ULTRASONIC SENSOR
+   To detect obstacles in extreme conditions since the sensor is not affected by dust, moisture, and dirt. Also, an ultrasonic sensor can be used in a dark environment since the light does not affect an ultrasonic sensor's detection ability.
+
+## DC MOTOR
+ DC motor converts direct current electrical energy into mechanical energy. ... At the most basic level, DC motors work well in robotics because they allow the robot to be battery powered, which offers great advantages for a variety of robotic applications, particularly mobile and collaborative robots
+
+## ROTAVATOR
+  Rotavator mainly used for seed bed preparation within one or two passes and is suitable in removing & mixing residual of maize, wheat, sugarcane etc., thereby, helps to improve soil health and save fuel, cost, time & energy as well.
+                                                                                                         
+
+
+ 
 
 
 
