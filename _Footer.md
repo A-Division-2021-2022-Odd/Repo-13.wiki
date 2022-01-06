@@ -1,0 +1,3 @@
+# Problem Definition
+
+Design 5 water sprinkler robots under 10,000 rupees per robot. The robot should be portable and should not be more than 2ft*2ft*2ft it should be semi automatic and remote controlled. The water storage capacity needed in the robot is 10 liters and should be working for 3 hours per day . It should complete its task within one hour . The robot should have alerting feature after completing the task and when water in the storage is about to finish. It should also have security alert system . The robot will be used twice a day. This robot is in the shape of cube and performs only one/ single task.
