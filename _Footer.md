@@ -1,1 +1,1 @@
-  
+Design 5 water sprinkler robots under 10,000 rupees per robot. The robot should be portable 
