@@ -40,7 +40,27 @@
    
 ## Problem definition version 1.1:-
 
-Design a agribot model which should be portable, semi-automatic, it should be shaped in the form of cube and should be operated by remote control
+Design a Agribot model which should be portable, semi-automatic, it should be shaped in the form of cube and should be operated by remote control
+
+
+    
+ #  1.4 Identify Clients Functions
+
+## Step 1 Prepare a list of design functions
+ 
+| Table 4 Functions identified |
+|------------------------------|
+
+|SI. No| Functions |
+|------|-----------|
+| 1    | Which kind of agribot do you want? |
+| 2    | Do you need any alert/notification feature? |
+| 3    | Do you want security alert system?     |
+| 4    | Do you need any sounds in it? |
+
+## Problem definition 1.4 
+ Design a Agri model that should be user friendly. should be portable, it should be semi automatic.it is water sprinkling robot. it should have both notification and alert feature.it as security alert system. it also have a alert notification.
+
       
      
 		
