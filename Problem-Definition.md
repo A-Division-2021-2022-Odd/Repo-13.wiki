@@ -23,10 +23,24 @@
 |19|		|                      |
 
 
-   
+#   1.2 Identifying Client's objectives   
 
-     
+## step 1:- Prepare the list of designs
+
+| Table 2 : objectives identified |
+|---------------------------------|
+
+
+|SL.NO|   Objectives|
+|-----|-------------|
+|1| The Model should be portable|
+|2|The Model should be semi automatic|
+|3|The Model should be in the shape of cube|
+|4| The Machine should be operated by remote control|  
    
+## Problem definition version 1.1:-
+
+Design a agribot model which should be portable, semi-automatic, it should be shaped in the form of cube and should be operated by remote control
       
      
 		
