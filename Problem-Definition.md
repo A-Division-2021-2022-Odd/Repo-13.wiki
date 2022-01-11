@@ -44,11 +44,11 @@ Design a Agribot model which should be portable, semi-automatic, it should be sh
 
 
     
- #  1.4 Identify Clients Functions
+ #  1.3 Identify Clients Functions
 
 ## Step 1 Prepare a list of design functions
  
-| Table 4 Functions identified |
+| Table 3 Functions identified |
 |------------------------------|
 
 |SI. No| Functions |
@@ -58,8 +58,29 @@ Design a Agribot model which should be portable, semi-automatic, it should be sh
 | 3    | Do you want security alert system?     |
 | 4    | Do you need any sounds in it? |
 
-## Problem definition 1.4 
+## Problem definition 1.3
  Design a Agri model that should be user friendly. should be portable, it should be semi automatic.it is water sprinkling robot. it should have both notification and alert feature.it as security alert system. it also have a alert notification.
+
+
+# 1.4 Identify Clients Constraints 
+
+## Step a list of design constraints
+
+| Table 4 constraints identified |
+|--------------------------------|
+
+
+|Sl.No|Constraints|
+|-----|-----------|
+|1|size should be 2feet*2feet*2feet|
+|2|Capacity should be 10 liter|
+|3|Time provided is 75 days|
+|4|Task completed around 1 hour|
+|5|Budget is Rs 10000|
+|6|Using time is 3 hours|
+|7|single tasking bot|
+|8|Quantity of robots is 5|
+|9|We can use it for 2 times per day|
 
       
      
