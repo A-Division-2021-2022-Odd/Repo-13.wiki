@@ -59,7 +59,8 @@ Design a Agribot model which should be portable, semi-automatic, it should be sh
 | 4    | Do you need any sounds in it? |
 
 ## Problem definition 1.3
- Design a Agri model that should be user friendly. should be portable, it should be semi automatic.it is water sprinkling robot. it should have both notification and alert feature.it as security alert system. it also have a alert notification.
+ Design a robot that should be user friendly. It should be portable, it should be semi automatic. It is water sprinkling robot and it should have 
+ notification/alert feature. It should have security alert system and sound in it.
 
 
 # 1.4 Identify Clients Constraints 
@@ -74,7 +75,7 @@ Design a Agribot model which should be portable, semi-automatic, it should be sh
 |-----|-----------|
 |1|size should be 2feet*2feet*2feet|
 |2|Capacity should be 10 liter|
-|3|Time provided is 75 days|
+|3|Time provided is 3 months|
 |4|Task completed around 1 hour|
 |5|Budget is Rs 10000|
 |6|Using time is 3 hours|
@@ -82,6 +83,8 @@ Design a Agribot model which should be portable, semi-automatic, it should be sh
 |8|Quantity of robots is 5|
 |9|We can use it for 2 times per day|
 
+## Problem definition 1.4
+Design 5 robots of the size 2ft*2ft*2ft with 10 liters capacity within 3 months. Each robot should cost around 10000 rupees and should perform single task. Robot should complete its task within 1 hour. Robot will be used for 3 hours twice a day.
       
      
 		
