@@ -25,7 +25,7 @@
 
 #   1.2 Identifying Client's objectives   
 
-## step 1:- Prepare the list of designs
+## step 1:- Prepare a list of design objectives
 
 | Table 2 : objectives identified |
 |---------------------------------|
@@ -86,5 +86,9 @@ Design a Agribot model which should be portable, semi-automatic, it should be sh
 ## Problem definition 1.4
 Design 5 robots of the size 2ft*2ft*2ft with 10 liters capacity within 3 months. Each robot should cost around 10000 rupees and should perform single task. Robot should complete its task within 1 hour. Robot will be used for 3 hours twice a day.
       
-     
-		
+  
+## problem definition 1.5
+
+Design a Agribot model which should be portable, semi-automatic, it should be shaped in the form of cube and should be operated by remote control
+that should be user friendly. It should be portable, it should be semi automatic. It is water sprinkling robot and it should have 
+notification/alert feature. It should have security alert system and sound in it. the size of the robot will be 2ft*2ft*2ft with 10 liters capacity within 3 months. Each robot should cost around 10000 rupees and should perform single task. Robot should complete its task within 1 hour. Robot will be used for 3 hours twice a day.
