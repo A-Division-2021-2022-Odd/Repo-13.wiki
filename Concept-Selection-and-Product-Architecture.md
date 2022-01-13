@@ -17,6 +17,6 @@
 |Size|7|Datum|+|+|0|
 |User friendly|8|Datum|++|+|+|
 |Saftey|9|Datum|+|+|+|
-|Score(+)||
-|Score(-)||
-|Total||
+|Score(+)||0|
+|Score(-)||0|
+|Total||0|
