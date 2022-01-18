@@ -47,3 +47,4 @@
 |   |          | size|0| The size of the robot is a bit larger then compared to the other bots|
 |   |          | user friendly|8| This robot can be easily operated without much issue|
 |   |          | safety|9| This robot is safe to use and doesn't harm any plants or Human beings|
+
