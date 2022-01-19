@@ -44,5 +44,6 @@
 # Designs
 
 ## Design 1: Misting robot
+![](https://github.com/A-Division-2021-2022-Odd/Repo-13/blob/main/mistbot.jpeg)
 
 
