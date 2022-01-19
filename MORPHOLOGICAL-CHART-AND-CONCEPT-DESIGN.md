@@ -41,4 +41,8 @@
  | 5 | Power supply | BATTERY![BATTERY](https://www.heliosps.co.nz/wp-content/uploads/sites/3/2018/04/SR100HL-100-W-POWER-SUPPLY-BATTERY-CHARGER-2.png)|AC OR ADAPTER ![AC OR DC ADAPTER](https://www.makerfabs.com/image/cache/makerfabs/9V-2A%20ACDC%20Power%20Adapter%20with%20Cable/9V-2A%20ACDC%20Power%20Adapter%20with%20Cable_1-1000x750.JPG)| USB Supplier ![USB SUPPLIER](https://www.connectorsupplier.com/wp-content/uploads/JAE-DX07.jpg)| Solar ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMksEir2SNNLf1CRHvTM6J7dwcTbX7aCKqQQ&usqp=CAU)|
  | 6 | Robot on/off | TOUCH SENSOR![TORCH SENSOR](https://img3.exportersindia.com/product_images/bc-full/dir_31/917117/push-button-torch-switches-1790952.jpg) | SWITCH ![SWITCH](https://m.media-amazon.com/images/I/71mdSN3sfxL._AC_SY355_.jpg) | REMOTE CONTROLLER ![REMOTE CONTROLLER](https://www.ubuy.co.in/productimg/?image=aHR0cHM6Ly9pNS53YWxtYXJ0aW1hZ2VzLmNvbS9hc3IvZjlkYTg3MzUtZjRlZS00MDc1LWIyNmYtZGY4ODIxNGVjNDg5XzEuYjUzMGY1Yzc4OTJmOGUwMWQxOGJlNmJiYzc0Y2M4MWEuanBlZw.jpg) | ----| 
 
+# Designs
+
+## Design 1: Misting robot
+
 
