@@ -1,4 +1,4 @@
-# 1.1 Question and Answers
+# 2.1 Question and Answers
  ## Table 1: Questions and Answers
 
 |SL.NO| Questions| Answers| Objective/Function/Constraints|
@@ -23,7 +23,7 @@
 |19|		|                      |
 
 
-#   1.2 Identifying Client's objectives   
+#   2.2 Identifying Client's objectives   
 
 ## step 1:- Prepare a list of design objectives
 
@@ -38,13 +38,13 @@
 |3|The Model should be in the shape of cube|
 |4| The Machine should be operated by remote control|  
    
-## Problem definition version 1.1:-
+## Problem definition 2.2:
 
 Design a Agribot model which should be portable, semi-automatic, it should be shaped in the form of cube and should be operated by remote control
 
 
     
- #  1.3 Identify Clients Functions
+ #  2.3 Identify Client's Functions
 
 ## Step 1 Prepare a list of design functions
  
@@ -58,12 +58,12 @@ Design a Agribot model which should be portable, semi-automatic, it should be sh
 | 3    | Do you want security alert system?     |
 | 4    | Do you need any sounds in it? |
 
-## Problem definition 1.3
+## Problem definition 2.3:
  Design a robot that should be user friendly. It should be portable, it should be semi automatic. It is water sprinkling robot and it should have 
  notification/alert feature. It should have security alert system and sound in it.
 
 
-# 1.4 Identify Clients Constraints 
+# 2.4 Identify Client's Constraints 
 
 ## Step a list of design constraints
 
@@ -83,11 +83,11 @@ Design a Agribot model which should be portable, semi-automatic, it should be sh
 |8|Quantity of robots is 5|
 |9|We can use it for 2 times per day|
 
-## Problem definition 1.4
+## Problem definition 2.4:
 Design 5 robots of the size 2ft*2ft*2ft with 10 liters capacity within 3 months. Each robot should cost around 10000 rupees and should perform single task. Robot should complete its task within 1 hour. Robot will be used for 3 hours twice a day.
       
   
-## problem definition 1.5
+## problem definition 2.5:
 
 Design a Agribot model which should be portable, semi-automatic, it should be shaped in the form of cube and should be operated by remote control
 that should be user friendly. It should be portable, it should be semi automatic. It is water sprinkling robot and it should have 
