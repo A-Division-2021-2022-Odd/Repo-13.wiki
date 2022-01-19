@@ -42,15 +42,19 @@
 # 3.4 Designs
 
 ## Design 1: Misting robot
+ ( Melvin.Tony )
 ![](https://github.com/A-Division-2021-2022-Odd/Repo-13/blob/main/mistbot.jpeg)
 
 ## Design 2: Sprinkler robot
+ ( Shrilaxmi.Acharya )
 ![](https://github.com/A-Division-2021-2022-Odd/Repo-13/blob/main/sprinklerbot.jpeg)
 
 ## Design 3: Spraying robot
+ ( Aditya.Usulkar )
 ![](https://github.com/A-Division-2021-2022-Odd/Repo-13/blob/main/spraybot.jpeg)
 
 ## Design 4: Water jet robot
+ ( Sangeeta.Melligeri )
 ![](https://github.com/A-Division-2021-2022-Odd/Repo-13/blob/main/waterjetbot.jpeg)
 
 
