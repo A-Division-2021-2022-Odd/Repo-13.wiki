@@ -28,11 +28,11 @@
 |SL.no|Design name|objective|Score Allocated|Justification for the score|
 |-----|-----------|---------|---------------|---------------------------|
 | 1.| Misting|cost|Datum|-----------------------------------------------|
-|   |        | portability|Datum|---------------------------------------|
-|   |        | size|Datum|----------------------------------------------|
-|   |        | user friendly|Datum|-------------------------------------|
-|   |        | safety|Datum|--------------------------------------------|
-|2. |sprinkler|cost| 12|This specific robot comes is less price which will be a huge help for farmers in buying the product|
+|   |        | portability |Datum|---------------------------------------|
+|   |        | size |Datum|----------------------------------------------|
+|   |        | user friendly |Datum|-------------------------------------|
+|   |        | safety |Datum|--------------------------------------------|
+|2. |sprinkler |cost| 12|This specific robot comes is less price which will be a huge help for farmers in buying the product|
 |   |        | portability|7| This bot small  and can move easily around the field without causing much trouble and can be portable easily |
 |   |        | size|7| this bot is compact in size and can be carried easily|
 |   |        | user friendly|16| It can be operated easily with simple basic guide|
@@ -42,16 +42,15 @@
 |   |         | size|7| The size of the robot is not too big and can be man handeled easily|
 |   |         | user friendly|8| This robot is easily operatable and doesn't require much to understand the controls of the robot|
 |   |         |safety|9| This robot is completely arranged in a way that it doesn't have direct contact thorough the electrical components and is safe to use|
-|4. | water jet|cost|-6| The cost of this robot is high in price compared to the other bot,and cannot be easily affordable|
+|4. | water jet |cost|-6| The cost of this robot is high in price compared to the other bot,and cannot be easily affordable|
 |   |          |portability|-7| The robot is not portable and will also have difficulty in man handeling the bot|
 |   |          | size|0| The size of the robot is a bit larger then compared to the other bots|
 |   |          | user friendly|8| This robot can be easily operated without much issue|
 |   |          | safety|9| This robot is safe to use and doesn't harm any plants or Human beings|
 
+# 4.4 FUNCTIONAL CLUSTERING
 
-# 4.4 FUNGTIONAL CLUSTERING
-
-![functional cluster](https://instagram.fmaa2-3.fna.fbcdn.net/v/t51.2885-15/e15/271965629_1609482922730069_5543920669928362554_n.jpg?_nc_ht=instagram.fmaa2-3.fna.fbcdn.net&_nc_cat=105&_nc_ohc=jm-dlEzXfC8AX-TZV-A&edm=ABJHkxYAAAAA&ccb=7-4&ig_cache_key=Mjc1MzgxMTUzOTQ1NTEwOTg2MA%3D%3D.2-ccb7-4&oh=00_AT-hvVI1z7oOpUljVydhhqVjtIjaYdUCNywIHtW_CXF_iA&oe=61EE75A0&_nc_sid=fa978c)
+![FUNCTIONAL CLUSTERING](https://scontent-tir2-1.cdninstagram.com/v/t51.2885-15/e15/272071168_321874866613402_8447083514037868056_n.jpg?_nc_ht=scontent-tir2-1.cdninstagram.com&_nc_cat=110&_nc_ohc=TGs5gOBt8WMAX_-lQvM&edm=ABJHkxYAAAAA&ccb=7-4&ig_cache_key=Mjc1NDY4MDE5MTc1NzU1MzcxNg%3D%3D.2-ccb7-4&oh=00_AT9g2MBDTSNLp8WPByJezJMJIrLO6x8aqg5U1VmCzHx0HA&oe=61EEC863&_nc_sid=fa978c)
 
 
 
@@ -61,8 +60,7 @@
 |-----|----------|
 |1    | Body     |
 | 2   | User interface|
-| 3   | Indicating Sensing|
-|4    | Watering|
+| 3   | Watering|
 
 
 
