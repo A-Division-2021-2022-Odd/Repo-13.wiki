@@ -53,5 +53,6 @@
 ![](https://github.com/A-Division-2021-2022-Odd/Repo-13/blob/main/spraybot.jpeg)
 
 ## Design 4: Water jet robot
+![](https://github.com/A-Division-2021-2022-Odd/Repo-13/blob/main/waterjetbot.jpeg)
 
 
