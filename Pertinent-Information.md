@@ -12,7 +12,7 @@
 
 Agribot is a robot designed for agricultural purposes. It is designed to minimize the labor of farmers in addition to increasing the speed and accuracy of the work. It performs the elementary functions involved in farming i.e. ploughing the field, sowing of seeds and covering the seeds with soil. The robot is autonomous and provides the facility for optional switching of the ploughing system when required. PSoC (Programmable System on Chip) controller from Cypress Semiconductor, USA is used to control the robot.
 
-# Water Sprinkler Robot
+# 1.1 Water Sprinkler Robot
 
    Irrigation systems require large piping setups along with many sprinklers in order to achieve proper irrigation. It requires expensive piping as well as sprinkler costs along with high powered motors in order to drive water through such long pipes. Not everyone can afford such expensive sprinklers. There is always a chance of leakages that may cause an oversupply of water.
    To solve this problem we introduce water sprinkler robot which can be helpful to the farmers in irrigation and watering the crops in proper way and it also saves a lot of time. It sprays water evenly without causing any oversupply or undersupply of water which will save water and also helps the plants to grow well.
@@ -77,7 +77,7 @@ Research Journal of Engineering and Technology, Volume 5, no. 6, June2018.
 https://nevonprojects.com/plant-irrigation-water-sprinkler-robot/
 
 
-# Seed Sowing Robot
+# 1.2 Seed Sowing Robot
 
 Seed plantation is one of the most important and day-to-day job of the farmers. With the help of automation the work becomes easy and errorless. Robots small sized wheels performs well, the lightweight of the robots do not compact the soil.
 
@@ -172,7 +172,7 @@ Journal Of Advanced Agricultural Sciences And Technology 2015, Volume 4, Issue 1
 
 
 
-#  Automated fruit harvesting robot
+# 1.3  Automated fruit harvesting robot
 
 Automation and labor saving in agriculture have been required recently. However, mechanization and robots for growing fruits have not been advanced. This study proposes a method of detecting fruits and automated harvesting using a robot arm. A highly fast and accurate method with a Single Shot MultiBox Detector is used herein to detect the position of fruit, and a stereo camera is used to detect the three-dimensional position.
 
@@ -235,7 +235,7 @@ These are advanced parts of the robotic arm that are responsible for determining
 * https://itstillworks.com/parts-robotic-arm-5913826.html
 
 
-# Crop weeding robot
+# 1.4 Crop weeding robot
 
  Crop weeding is a one of the most important job for farmers. with the help of robot we can do fast and easy. India is a country of rural. It has approximate 640,867 villages. Most of the villages are associated with agriculture. 57 % (50 – 60%) people are depending upon agriculture for their livelihood. Weed control is vital to agriculture, Because weeds decrease yield, increase production costs, interfere with harvest, and lower production quality. Weeds also impede irrigation water-flow, interfere with pesticide application, and harbour diseases organism. Weeding  robots are one answer to the problem of sustainability. The accuracy that they can provide can reduce the amount of chemicals used significantly, helping Australia move to a more organic farming style. 
 
