@@ -47,6 +47,7 @@
 ![](https://github.com/A-Division-2021-2022-Odd/Repo-13/blob/main/mistbot.jpeg)
 
 ## Design 2: Sprinkler robot
+![](https://github.com/A-Division-2021-2022-Odd/Repo-13/blob/main/sprinklerbot.jpeg)
 
 ## Design 3: Spraying robot
 ![](https://github.com/A-Division-2021-2022-Odd/Repo-13/blob/main/spraybot.jpeg)
