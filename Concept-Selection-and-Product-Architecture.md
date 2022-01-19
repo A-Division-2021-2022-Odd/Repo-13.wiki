@@ -22,7 +22,7 @@
 |Total||0|51|37|4|
 
 
-# Justification for the the scores given
+# 4.3 Justification for the the scores given
 
 
 |SL.no|Design name|objective|Score Allocated|Justification for the score|
@@ -49,13 +49,13 @@
 |   |          | safety|9| This robot is safe to use and doesn't harm any plants or Human beings|
 
 
-4.4 FUNGTIONAL CLUSTERING
+# 4.4 FUNGTIONAL CLUSTERING
 
 ![functional cluster](https://instagram.fmaa2-3.fna.fbcdn.net/v/t51.2885-15/e15/271965629_1609482922730069_5543920669928362554_n.jpg?_nc_ht=instagram.fmaa2-3.fna.fbcdn.net&_nc_cat=105&_nc_ohc=jm-dlEzXfC8AX-TZV-A&edm=ABJHkxYAAAAA&ccb=7-4&ig_cache_key=Mjc1MzgxMTUzOTQ1NTEwOTg2MA%3D%3D.2-ccb7-4&oh=00_AT-hvVI1z7oOpUljVydhhqVjtIjaYdUCNywIHtW_CXF_iA&oe=61EE75A0&_nc_sid=fa978c)
 
 
 
- 4.5 SUBSYSTEM LIST
+# 4.5 SUBSYSTEM LIST
    
 |SI NO| SUBSYSTEM|
 |-----|----------|
